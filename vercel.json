@@ -1,8 +1,4 @@
-@'
 {
-  "buildCommand": "npm install -g pnpm@10.6.1 && pnpm install && pnpm run build:frontend",
-  "outputDirectory": "apps/frontend/.next",
-  "installCommand": "echo skip",
+  "version": 2,
   "framework": "nextjs"
 }
-'@ | Out-File -FilePath vercel.json -Encoding utf8
