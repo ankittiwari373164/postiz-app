@@ -1,0 +1,1 @@
+"22" | Out-File -FilePath .node-version -Encoding utf8
